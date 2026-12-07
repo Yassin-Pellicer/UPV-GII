@@ -1,4 +1,25 @@
 {
-  "python-envs.defaultEnvManager": "ms-python.python:conda",
-  "python-envs.defaultPackageManager": "ms-python.python:conda"
+  "sqltools.connections": [
+    {
+      "previewLimit": 50,
+      "driver": "SQLite",
+      "name": "docencia",
+      "group": "docencia",
+      "database": "${workspaceFolder:BASES_DE_DATOS}/docencia.db"
+    },
+    {
+      "previewLimit": 50,
+      "driver": "SQLite",
+      "name": "imdb",
+      "group": "imdb",
+      "database": "${workspaceFolder:BASES_DE_DATOS}//imdb.db"
+    },
+    {
+      "previewLimit": 50,
+      "driver": "SQLite",
+      "name": "pokemon",
+      "database": "${workspaceFolder:BASES_DE_DATOS}/project/pokemon.sqlite"
+    }
+  ],
+  "sqltools.useNodeRuntime": true
 }
